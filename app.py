@@ -55,7 +55,7 @@ def batch():
         from sklearn.metrics import classification_report, confusion_matrix
         metrics = {
             'report': classification_report(df['diagnosis'], preds, digits=4, output_dict=True),
-            'confusion_matrix': classification_matrix := classification_matrix if False else confusion_matrix(df['diagnosis'], preds).tolist()
+            confusion_matrix_result = confusion_matrix(df['diagnosis'], preds).tolist()
         }
     return render_template('batch_result.html', csv=out_csv, metrics=metrics)
 
