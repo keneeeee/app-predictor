@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>DEMA Predictor - Neutro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<div class="container py-4">
+  <div class="header d-flex justify-content-between align-items-center">
+    <div>
+      <h4 class="mb-0">DEMA Predictor</h4>
+      <small class="text-muted">Proyecto final - interfaz neutra y profesional</small>
+    </div>
+    <div>
+      <a class="btn btn-outline-secondary" href="/batch">Predicción por lotes</a>
+      <a class="btn btn-outline-primary" href="/api_docs">API</a>
+    </div>
+  </div>
+
+  <div class="card p-3 shadow-sm">
+    <h5>Predicción individual</h5>
+    <form action="/predict" method="post">
+      <div class="row">
+        {% for c in columns %}
+        <div class="col-md-4 my-1">
+          <label class="form-label small text-muted">{{c}}</label>
+          <input name="{{c}}" class="form-control" type="number" step="any" />
+        </div>
+        {% endfor %}
+      </div>
+      <div class="mt-3">
+        <button class="btn btn-primary">Predecir</button>
+      </div>
+    </form>
+  </div>
+  <footer class="mt-3 text-muted">Generado automáticamente — listo para entregar</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Batch - DEMA Predictor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+<div class="container py-4">
+  <div class="card p-3 shadow-sm">
+    <h5>Predicción por lotes</h5>
+    <p>Sube un CSV que contenga las columnas del formulario. Si contiene 'diagnosis' se mostrarán métricas.</p>
+    <form action="/batch" method="post" enctype="multipart/form-data">
+      <input type="file" name="file" class="form-control" />
+      <button class="btn btn-primary mt-2">Subir y predecir</button>
+    </form>
+    <a href="/" class="btn btn-link mt-3">Volver</a>
+  </div>
+</div>
+</body>
+</html>
